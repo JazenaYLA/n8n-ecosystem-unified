@@ -1,6 +1,6 @@
 # YAOC2 Gateway Workflows
 
-All 7 n8n workflows running on the **gateway LXC** (`n8n.lab.threatresearcher.net:5678`).
+All 7 n8n workflows running on the **gateway LXC** (`n8n.example.com:5678`).
 
 ## Architecture
 
@@ -38,7 +38,7 @@ OPENCTI_URL=http://opencti:4000
 OPENCTI_API_KEY=<key>
 
 # MISP
-MISP_URL=https://misp.lab.threatresearcher.net
+MISP_URL=https://misp.example.com
 MISP_API_KEY=<key>
 
 # Cortex
