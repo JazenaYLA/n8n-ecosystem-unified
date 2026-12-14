@@ -125,7 +125,7 @@ The Tiered Model Router produces `{ output, tier, complexity }`. For YAOC2, an a
 
 The Brain's agents call YAOC2-controlled CTI tools only via MCP:
 
-- MCP endpoint: `https://gateway.lab.threatresearcher.net/rest/mcp/sse`
+- MCP endpoint: `https://gateway.example.com/rest/mcp/sse`
 - Auth: `Authorization: Bearer {{ $env.GATEWAY_MCP_TOKEN }}`
 - Store the token in `/opt/n8n.env` on the Brain LXC; rotate via Infisical.
 - From this repo's perspective these are generic virtual tools (`misp_enrich`, `opencti_sync`, etc.).
