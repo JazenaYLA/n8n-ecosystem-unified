@@ -205,7 +205,7 @@
     },
     {
       "parameters": {
-        "url": "https://gateway.lab.threatresearcher.net/rest/mcp/sse",
+        "url": "https://gateway.example.com/rest/mcp/sse",
         "headerName": "Authorization",
         "headerValue": "Bearer {{ $env.GATEWAY_MCP_TOKEN }}",
         "authentication": "header",
